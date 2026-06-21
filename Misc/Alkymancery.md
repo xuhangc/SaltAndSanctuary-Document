@@ -1,0 +1,3 @@
+# Alkymancery
+
+#redirect Salt Alkymancery

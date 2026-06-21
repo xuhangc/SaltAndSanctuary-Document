@@ -1,0 +1,3 @@
+# Mints
+
+#redirect Minty Skell

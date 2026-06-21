@@ -1,0 +1,12 @@
+# Masterless Knight
+
+The **Masterless Knight** is a character in *Salt and Sanctuary*. His origins are never stated, but the fact that he wears the Scorpion Krug, Scorpion Dizcek and Scorpion Kolluk (though curiously not the Scorpion Migfer) suggests that he was a part of the Desert Sentry. Additionally, he wields the Boeotian Greatshield and the Infantry Pollaxe.
+
+The character appears various times throughout the protagonist's own journey, nearly every time creating a new goal of his own.
+
+1. Appearances
+The Masterless Knight first appears outside The Festering Banquet after the battle with The Sodden Knight, asking the playable character what their quest is and revealing his own: to go to the Castle of Storms and slay its guardians and the Kraekan Wyrm. He also notes that the bridge to it is broken and hints about the Mad Jester. If they answer yes to his first question, he will later be at the edge of the Castle of Storms, sharing rumors he has heard about the Despondent Thief and her Shadowflip Brand as well as wondering about the origin of the castle.
+
+After the playable character obtains the Shadowflip Brand, he is present between the Castle of Storms and the Dome of the Forgotten. The knight notices that they slayed the "dragon", and he wasn't there to help. Thus, he decides to make a new quest: invading the Ziggurat of Dust, before changing his mind to going to the Red Hall of Cages in order to avoid the Dome of the Forgotten. The Masterless Knight is encountered a fourth time in Hager's Cavern, and notices the Castle of Storms and Red Hall of Cages' similarities to locations in Kulka'as and Askaria, and speculates that it is the work of "some mad architect".
+
+Much later, he is present in The Ruined Temple, having met a woman from Kulka'as who wondered what the "point of it" all was. He simply answered that "we must quest" and reveals that she was later devoured by beasts. The Masterless Knight also states that he had been adventuring since the age of thirteen and decides to go into the Pitchwoods next. He is found for a final time at the end of the Pitchwoods, after the battle with Carsejaw the Cruel, deciding that his quest has ended here, but "a dozen more take its place". He gives the playable character A King's Orders which he had found along the way and says one final thing: "Despair is nothing more than a forfeiture of privilege." After this final piece of dialogue, players earn the Wise Words trophy.

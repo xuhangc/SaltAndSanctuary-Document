@@ -1,0 +1,3 @@
+# Sunken Keep
+
+The **Sunken Keep** is a location in *Salt and Sanctuary*. As the name implies, it is a fortress that at some point sunk under the sea. It is unknown where it was located, but the presence of Vilehawks and the fact that it is located next to The Watching Woods and Village of Smiles suggest that it was in Liven. During the events of the game, it is nearly completely abandoned and infested with Kraekans including Retchfeeders, the Kraekan Cyclops and The False Jester. After defeating The False Jester, the player receives the Vertigo Brand which allows them to enter the Castle of Storms from the "real" jester.

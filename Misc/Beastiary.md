@@ -1,0 +1,3 @@
+# Beastiary
+
+#redirect Bestiary

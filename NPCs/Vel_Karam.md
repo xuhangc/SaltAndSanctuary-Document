@@ -1,0 +1,3 @@
+# Vel Karam
+
+- Vel Karam** is a character mentioned in The Tale of Vel Karam. She was a witch speculated to be of Kraekan origin who went from town to town, gaining the trust of their people by being an "oracle of light", eventually (after thirteen days) stealing their hands with dark magic. Her history was muddied, but everyone agreed she was born of the sea. One victim of this, Eggari, later found her at the top of a tower (heavily implied to be in the Pitchwoods) where these hands had been taken. She was killed, but revealed that her thread of life was linked to that of anyone else who had their hands. Thus, Eggari, and everyone in his village, died or was turned into a zombie-like thrall.

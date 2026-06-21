@@ -1,0 +1,3 @@
+# The Fool
+
+#redirect Gilbael

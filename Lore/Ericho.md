@@ -1,0 +1,3 @@
+# Ericho
+
+#redirect King Ericho
